@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# Entornos virtuales
+venv/
+.env
+.venv/
+
+# API keys y secretos
+API keys.txt
+*.env
+secrets.txt
+
+# Base de datos de memoria (se genera localmente al ejecutar)
+memoria_cat_db/
+
+# Outputs generados
+CAT_Informe*.txt
+CAT_*.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Archivos temporales de Office
+~$*
+
+# macOS
+.DS_Store
